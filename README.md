@@ -205,6 +205,10 @@ Gera `dist\PdfBatchUploader\PdfBatchUploader.exe` (UI). Nenhum dado de usuário 
 - A convenção do 13º sem mês explícito (`AAAA-12`) é uma escolha do demo; ajuste ao seu portal.
 - A UI Tkinter é mínima (sem edição de perfis; o cadastro é editado em JSON e validado pela CLI).
 
+## Contexto
+
+Versão de referência inspirada em problemas reais de um ambiente de produção que administro, reescrita do zero sem código, dados ou infraestrutura de clientes. Desenvolvida com assistência de IA. Arquitetura, decisões de segurança, testes e validação são de minha autoria.
+
 ## Licença
 
 MIT — veja [LICENSE](LICENSE).
